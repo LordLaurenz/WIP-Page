@@ -65,16 +65,6 @@
   /* fern: grows in from the left edge of the window */
   .ll .fern{margin:clamp(88px,11vw,168px) 0 0;}
   .ll .fern img{display:block;width:min(94%,72vw + 60px,1240px);height:auto;}
-  .ll .close::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(10,28,20,.86) 0%,rgba(10,28,20,.74) 38%,rgba(10,28,20,.12) 78%);}
-  .ll .close{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;background:#12241a;color:#faf9f5;padding:clamp(32px,6vw,80px);min-height:clamp(460px,46vw,600px);}
-  .ll .close img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 62%;}
-  .ll .close h2{font-size:clamp(30px,1.4rem + 3vw,56px);line-height:1.06;letter-spacing:-0.03em;font-weight:700;margin:0;max-width:11em;text-wrap:balance;}
-  .ll .close .cta{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;margin-top:30px;}
-  .ll .btn.light{background:#faf9f5;color:var(--ink);}
-  .ll .btn.light:hover{background:#fff;}
-  .ll .close .more{color:#faf9f5;}
-  .ll .close .more:hover{border-bottom-color:#faf9f5;}
-  .ll .close a:focus-visible{outline-color:#faf9f5;}
   /* footer */
   .ll .soc{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;color:var(--mute);transition:color .3s var(--ease),background .3s var(--ease);}
   .ll .soc:hover{color:var(--ink);background:var(--sand);}
@@ -84,8 +74,15 @@
   @keyframes rise{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:none;}}
   .ll .in{animation:rise 1s var(--ease) both;}
   @media (prefers-reduced-motion: reduce){.ll .in{animation:none;}.ll .btn:hover{transform:none;}.ll .lg,.ll .lg .g,.ll .nav.is-compact .lg .g,.ll .lg .lf,.ll .lg .sl,.ll .nav{transition:none;}html{scroll-behavior:auto;}}
-  @media (max-width:720px){.ll .fern img{width:96%;}.ll .close{min-height:600px;}.ll .close::before{background:linear-gradient(180deg,rgba(10,28,20,.88) 0%,rgba(10,28,20,.76) 46%,rgba(10,28,20,.08) 80%);}.ll .lg{font-size:17px;}.ll .nav.is-compact .lg{transform:scale(1.7);}}
+  @media (max-width:720px){.ll .fern img{width:96%;}.ll .lg{font-size:17px;}.ll .nav.is-compact .lg{transform:scale(1.7);}}
   @media (max-width:480px){.ll .lg{font-size:clamp(12px,3.9vw,17px);}.ll .btn.sm{grid-column:3;padding:0 13px;font-size:13px;}}
+  /* closing: plant grows out of the footer line */
+  .ll .end{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;}
+  .ll .end h2{font-size:clamp(30px,1.4rem + 3vw,56px);line-height:1.06;letter-spacing:-0.03em;font-weight:700;margin:0;max-width:11em;text-wrap:balance;}
+  .ll .endtext{align-self:center;}
+  .ll .end .cta{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;margin-top:clamp(30px,3.4vw,44px);}
+  .ll .end img{display:block;flex:0 0 auto;width:clamp(240px,30vw,390px);height:auto;margin-right:clamp(0px,4vw,56px);}
+  @media (max-width:720px){.ll .end{flex-direction:column;align-items:stretch;gap:72px;}.ll .endtext{align-self:auto;}.ll .end img{width:68%;margin:0 0 0 auto;}}
 </style>
 </head>
 <body>
