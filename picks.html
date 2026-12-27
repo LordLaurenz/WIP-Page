@@ -98,10 +98,10 @@
   .ll .list a:hover b,.ll .list a:focus-visible b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;}
   @media (max-width:720px){.ll .areas{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;gap:32px;}.ll .index{order:-1;padding-top:32px;}.ll .plant img{max-height:max(280px,calc(100svh - 210px - var(--foot)));}.ll main{--foot:158px;}}
   @media (prefers-reduced-motion: reduce){.ll .dots i{transition:none;}}
-  /* small fern standing on the footer line, left edge in line with the social icons */
+  /* small fern standing on the footer line, slightly inset from the social icons */
   .ll footer .wrap>div{position:relative;}
-  .ll .sprig{position:absolute;left:0;bottom:calc(100% + 1px);width:auto;height:148px;pointer-events:none;-webkit-user-select:none;user-select:none;}
-  @media (max-width:720px){.ll .sprig{height:112px;}.ll main:has(.hero){padding-bottom:168px;}}
+  .ll .sprig{position:absolute;left:16px;bottom:calc(100% + 1px);width:auto;height:202px;pointer-events:none;-webkit-user-select:none;user-select:none;}
+  @media (max-width:720px){.ll .sprig{left:8px;height:148px;}.ll main:has(.hero){padding-bottom:204px;}}
 </style>
 </head>
 <body>
