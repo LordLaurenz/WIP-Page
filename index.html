@@ -69,7 +69,7 @@
   .ll .nav.is-compact{border-bottom-color:var(--line);}
   .ll .navgrid{height:64px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;}
   /* logo */
-  .ll .brand{grid-column:2;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;}
+  .ll .brand{grid-column:2;grid-row:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:6px 4px;border-radius:8px;}
   .ll .lg{display:inline-flex;align-items:baseline;white-space:nowrap;font-family:'Inter','Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:20px;letter-spacing:0.01em;line-height:1;color:var(--ink);}
   .ll .lg .g{display:inline-block;overflow:hidden;vertical-align:baseline;transition:max-width .7s var(--ease),opacity .4s var(--ease),color .3s linear .4s;}
   .ll .lg svg{display:block;flex:0 0 auto;height:.727em;width:auto;overflow:visible;}
@@ -84,9 +84,11 @@
   /* buttons */
   .ll .btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 22px;border-radius:980px;background:var(--ink);color:#faf9f5;font-size:16px;font-weight:500;letter-spacing:-0.005em;transition:background .3s var(--ease),transform .3s var(--ease);}
   .ll .btn:hover{background:#3d3d3a;transform:scale(1.02);}
-  .ll .btn.sm{grid-column:3;min-height:36px;padding:0 16px;font-size:14px;justify-self:end;}
+  .ll .btn.sm{grid-column:3;grid-row:1;min-height:36px;padding:0 16px;font-size:14px;justify-self:end;}
   .ll .more{color:var(--ink);font-size:16px;display:inline-flex;align-items:center;gap:4px;min-height:44px;border-bottom:1px solid transparent;}
   .ll .more:hover{border-bottom-color:var(--ink);}
+  .ll .navl{grid-column:1;grid-row:1;justify-self:start;font-size:14px;font-weight:500;min-height:44px;display:inline-flex;align-items:center;}
+  .ll .navl:hover,.ll .navl[aria-current]{text-decoration:underline;text-underline-offset:5px;}
   /* type */
   .ll .headline{font-size:clamp(34px,4.9vw,66px);line-height:1.1;letter-spacing:-0.03em;margin:0;max-width:20em;color:var(--ink);font-weight:700;}
   .ll .headline .s{font-family:var(--serif);font-weight:400;letter-spacing:-0.025em;}
@@ -122,6 +124,7 @@
   <!-- nav -->
   <header class="nav">
     <div class="wrap navgrid">
+      <a class="navl" href="picks.html">Picks</a>
       <a href="#top" class="brand" aria-label="Laurenz Lange">
         <span class="lg" aria-hidden="true"><svg class="lf" viewBox="0 0 60 100"><path d="M0 0 H20 V80 H60 V100 H0 Z" fill="currentColor"></path></svg><span class="g">AURENZ&nbsp;L</span><svg class="sl" viewBox="0 0 58 100"><path d="M0 0 H22 L58 100 H36 Z" fill="currentColor"></path></svg><span class="g">NGE</span></span>
       </a>
